@@ -10,8 +10,8 @@ A production-grade meeting room booking system with **database-level concurrency
 
 ## 🚀 Live Demo
 
-- **Frontend:** [https://roomit.vercel.app](https://roomit.vercel.app) *(Add your deployed URL)*
-- **Backend API:** [https://roomit-api.onrender.com](https://roomit-api.onrender.com) *(Add your deployed URL)*
+- **Frontend:** [https://roomit-two.vercel.app/](https://roomit-two.vercel.app/)
+- **Backend API:** [https://roomit-g250.onrender.com](https://roomit-g250.onrender.com) 
 
 ## 📋 Features
 
